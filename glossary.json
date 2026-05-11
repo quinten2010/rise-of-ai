@@ -1,0 +1,26 @@
+[
+  {
+    "term": "LLM",
+    "definition": "Large Language Model trained on broad text corpora to generate, summarize, and reason over language tasks."
+  },
+  {
+    "term": "Alignment",
+    "definition": "The process of making AI behavior match human values, goals, and safety constraints."
+  },
+  {
+    "term": "Hallucination",
+    "definition": "A confident but incorrect model output that is not grounded in reliable evidence."
+  },
+  {
+    "term": "RLHF",
+    "definition": "Reinforcement Learning from Human Feedback, a method to shape model behavior using ranked human preferences."
+  },
+  {
+    "term": "Multimodal",
+    "definition": "Models that can process and generate across multiple input types, such as text, image, audio, and video."
+  },
+  {
+    "term": "Agentic AI",
+    "definition": "AI systems that can plan and execute multi-step tasks using tools and memory with limited supervision."
+  }
+]

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Rise of AI | History</title>
+    <meta name="description" content="Interactive timeline of major AI milestones." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <div class="progress-wrap" aria-hidden="true"><div id="progress-bar" class="progress-bar"></div></div>
+    <header class="topbar"><div class="topbar-inner"><a class="brand" href="index.html">The Rise of AI</a><ul class="menu"><li><a href="index.html">Home</a></li><li><a class="active" href="history.html">History</a></li><li><a href="applications.html">Applications</a></li><li><a href="future.html">Future</a></li><li><a href="ethics.html">Ethics</a></li><li><a href="glossary.html">Glossary</a></li><li><a href="sources.html">Sources</a></li><li><a href="about.html">About</a></li></ul><div id="settings" class="settings"><button id="settings-gear" class="gear" aria-label="Open settings">⚙</button><div class="settings-panel"><div class="stack"><div class="label">Theme</div><div class="theme-marks"><span id="mark-0">White</span><span id="mark-1">Dark</span><span id="mark-2">Pink</span></div><input id="theme-slider" type="range" min="0" max="2" step="1" value="1" /><div class="label" id="theme-value">Dark</div></div><div class="stack"><div class="label">Text size</div><select id="font-size-select"><option value="small">Small</option><option value="normal" selected>Normal</option><option value="large">Large</option></select></div></div></div></div></header>
+    <main id="main-content" class="page-grid">
+      <article id="article-content" class="article">
+        <section class="hero"><p class="kicker">Then</p><h1>History of Artificial Intelligence</h1><p>The journey of artificial intelligence spans decades of research, experimentation, and breakthrough discoveries. Understanding this history helps us appreciate how far we have come and where we are heading.</p></section>
+        <div class="tldr"><button class="button" data-tldr-toggle="history-tldr">Show TL;DR</button><div id="history-tldr" class="hidden"><ul><li>AI evolved in waves, from theory to practical systems.</li><li>Major inflections happened in 1956, 2012, and 2022.</li><li>Modern generative AI builds on decades of prior work.</li></ul></div></div>
+        <section>
+          <h2>Key milestones in AI history</h2>
+          <div class="timeline">
+            <article class="timeline-node"><h3>1950 - The Turing Test</h3><div class="timeline-detail"><p>Alan Turing proposes the "Imitation Game" as a test for machine intelligence, laying the foundation for AI evaluation.</p></div></article>
+            <article class="timeline-node"><h3>1956 - Birth of AI as a field</h3><div class="timeline-detail"><p>The Dartmouth Conference marks the official birth of AI as an academic discipline, organized by John McCarthy, Marvin Minsky, and others.</p></div></article>
+            <article class="timeline-node"><h3>1966 - ELIZA</h3><div class="timeline-detail"><p>Joseph Weizenbaum creates ELIZA at MIT, the first chatbot that simulated conversation using pattern matching.</p></div></article>
+            <article class="timeline-node"><h3>1997 - Deep Blue</h3><div class="timeline-detail"><p>IBM's Deep Blue becomes the first computer to defeat a world chess champion, demonstrating AI strategic capability.</p></div></article>
+            <article class="timeline-node"><h3>2012 - Deep Learning Revolution</h3><div class="timeline-detail"><p>AlexNet wins ImageNet competition with deep learning, sparking a new era of AI research and applications.</p></div></article>
+            <article class="timeline-node"><h3>2016 - AlphaGo</h3><div class="timeline-detail"><p>Google DeepMind's AlphaGo defeats a top Go player, showcasing AI's ability to master complex strategic games.</p></div></article>
+            <article class="timeline-node"><h3>2020 to 2022 - LLM and Generative Explosion</h3><div class="timeline-detail"><p>GPT-3, ChatGPT, and DALL-E bring generative AI to mainstream use and transform human-computer interaction.</p></div></article>
+          </div>
+        </section>
+        <section><h2>Key figures in AI development</h2><p><strong>Alan Turing</strong> laid the theoretical groundwork for computing and AI. <strong>John McCarthy</strong> coined the term Artificial Intelligence. <strong>Geoffrey Hinton</strong> and <strong>Yann LeCun</strong> helped power the deep learning era.</p></section>
+      </article>
+      <aside class="toc"><h3>On this page</h3><ul id="toc-list"></ul></aside>
+    </main>
+    <footer class="footer">&copy; 2026 The Rise of AI</footer>
+    <script src="app.js"></script>
+  </body>
+</html>

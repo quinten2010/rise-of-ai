@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Rise of AI | 2026 Platform</title>
+    <meta name="description" content="A modern AI knowledge platform covering history, applications, future, and ethics." />
+    <meta property="og:title" content="The Rise of AI" />
+    <meta property="og:description" content="Cutting-edge 2026 UI for understanding AI history, applications, future, and ethics." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <div class="progress-wrap" aria-hidden="true"><div id="progress-bar" class="progress-bar"></div></div>
+
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a class="brand" href="index.html">The Rise of AI</a>
+        <ul class="menu" aria-label="Main navigation">
+          <li><a class="active" href="index.html">Home</a></li>
+          <li><a href="history.html">History</a></li>
+          <li><a href="applications.html">Applications</a></li>
+          <li><a href="future.html">Future</a></li>
+          <li><a href="ethics.html">Ethics</a></li>
+          <li><a href="glossary.html">Glossary</a></li>
+          <li><a href="sources.html">Sources</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+        <div id="settings" class="settings">
+          <button id="settings-gear" class="gear" aria-label="Open settings">⚙</button>
+          <div class="settings-panel">
+            <div class="stack">
+              <div class="label">Theme</div>
+              <div class="theme-marks"><span id="mark-0">White</span><span id="mark-1">Dark</span><span id="mark-2">Pink</span></div>
+              <input id="theme-slider" type="range" min="0" max="2" step="1" value="1" aria-label="Theme slider" />
+              <div class="label" id="theme-value">Dark</div>
+            </div>
+            <div class="stack">
+              <div class="label">Text size</div>
+              <select id="font-size-select" aria-label="Text size">
+                <option value="small">Small</option>
+                <option value="normal" selected>Normal</option>
+                <option value="large">Large</option>
+              </select>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="hero">
+        <p class="kicker">2026 AI Platform</p>
+        <h1>The Rise of Artificial Intelligence</h1>
+        <p>
+          AI has shifted from a research niche to a global utility layer. It now shapes how we diagnose disease, build products,
+          write software, and make decisions across every major industry.
+        </p>
+        <div class="actions">
+          <a class="button primary" href="history.html">Read the timeline</a>
+          <a class="button" href="applications.html">See real-world uses</a>
+        </div>
+      </section>
+
+      <section class="bento" aria-label="Core sections">
+        <a class="card tile tile-main" href="history.html">
+          <i>🕒</i>
+          <h2>History</h2>
+          <p>From Turing and Dartmouth to deep learning and generative AI, explore the milestones that built today's systems.</p>
+        </a>
+        <a class="card tile" href="applications.html">
+          <i>⚡</i>
+          <h3>Applications</h3>
+          <p>Healthcare, finance, logistics, and daily knowledge work.</p>
+        </a>
+        <a class="card tile" href="future.html">
+          <i>🚀</i>
+          <h3>Future</h3>
+          <p>Near-, mid-, and long-term scenarios for AI systems.</p>
+        </a>
+        <a class="card tile" href="ethics.html">
+          <i>🛡</i>
+          <h3>Ethics</h3>
+          <p>Bias, accountability, privacy, and governance guardrails.</p>
+        </a>
+        <a class="card tile" href="glossary.html">
+          <i>📘</i>
+          <h3>Glossary</h3>
+          <p>Key AI terms and definitions with search.</p>
+        </a>
+      </section>
+
+      <section class="stats" aria-label="Key stats">
+        <article class="card stat"><strong data-stat="market">$190B+</strong><p>Estimated global AI market value</p></article>
+        <article class="card stat"><strong data-stat="adoption">78%</strong><p>Organizations using AI in one function</p></article>
+        <article class="card stat"><strong data-stat="speed">10x</strong><p>Acceleration in model capability over a short cycle</p></article>
+      </section>
+    </main>
+
+    <footer class="footer">&copy; 2026 The Rise of AI</footer>
+    <script src="app.js"></script>
+  </body>
+</html>
